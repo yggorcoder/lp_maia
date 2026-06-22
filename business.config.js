@@ -204,10 +204,10 @@ export const config = {
       },
       {
         name: "Profissional",
-        price: "49",
+        price: "99",
         period: "/mês",
         features: [
-          "5 Agentes de IA",
+          "1 Agente de IA",
           "1.000 mensagens/mês",
           "CRM completo",
           "Suporte prioritário",
@@ -217,7 +217,7 @@ export const config = {
       },
       {
         name: "Empresarial",
-        price: "99",
+        price: "499",
         period: "/mês",
         features: [
           "Agentes ilimitados",
