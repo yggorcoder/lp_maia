@@ -1,0 +1,52 @@
+---
+description: Fluxo de criação de novo site a partir de briefing do cliente (template automotivo)
+alwaysApply: true
+---
+
+# Novo site a partir de briefing
+
+Quando o usuário disser que tem um **briefing preenchido pelo cliente** e pedir adaptações para um novo site, siga este fluxo.
+
+## Gatilho
+
+Frases como: "este é o briefing", "briefing do cliente", "faça as adaptações para o novo site", "crie o site do cliente X".
+
+## Processo obrigatório
+
+1. **Ler o briefing** e mapear para `business.config.js` (template em `site-base-automotivo` ou cópia já criada).
+2. **Antes de codar**, listar informações **faltantes ou ambíguas** e pedir ao usuário (não inventar WhatsApp, endereço, domínio ou serviços).
+3. **Copiar o template** se ainda não existir pasta do cliente:
+   - Base: `c:\dev\site-base-automotivo`
+   - Destino: pasta indicada pelo usuário ou `c:\dev\nome-do-cliente`
+4. **Atualizar** `business.config.js` com todos os dados do briefing.
+5. **Assets**: orientar ou aplicar logo/fotos se o usuário enviar arquivos.
+6. **Cores**: alinhar `theme` em `business.config.js` e `src/index.css` à marca do cliente.
+7. **Rodar** `npm run sync` e validar build (`npm run build`).
+8. **Informar** o que foi feito e o que o usuário ainda precisa fazer (deploy Vercel, DNS, fotos reais).
+
+## Campos mínimos do briefing
+
+| Campo | Obrigatório |
+|-------|-------------|
+| Nome da empresa | Sim |
+| Cidade/UF | Sim |
+| WhatsApp (com DDD) | Sim |
+| Endereço (para mapa) | Sim |
+| Serviços principais | Sim |
+| Domínio desejado (www) | Recomendado |
+| Instagram | Recomendado |
+| Logo | Recomendado (pode pedir depois) |
+| Cor da marca | Opcional (usar padrão vermelho) |
+| Textos customizados hero/sobre | Opcional (gerar a partir dos serviços) |
+
+## O que NÃO fazer
+
+- Não assumir dados de outro cliente (ex.: Lapa Customs).
+- Não pedir ao usuário para editar `business.config.js` manualmente — o agente faz as alterações.
+- Não alterar componentes em `src/components/` salvo necessidade estrutural explícita.
+
+## Referência
+
+- Config: `business.config.js`
+- Guia deploy: `PLAYBOOK.md`
+- Início rápido: `README.md`

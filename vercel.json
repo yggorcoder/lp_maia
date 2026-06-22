@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "lp-maia.vercel.app"
+        }
+      ],
+      "destination": "https://lp-maia.vercel.app/:path*",
+      "permanent": true
+    }
+  ]
+}
