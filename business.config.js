@@ -12,11 +12,10 @@ export const config = {
   nameParts: { first: "MA", highlight: "IA" },
   tagline: "Meus Agentes de IA",
 
-  // URL canônica. Na Vercel sem domínio próprio: https://NOME-DO-PROJETO.vercel.app
-  // Após o 1º deploy, confira a URL em vercel.com e ajuste siteUrl + VITE_SITE_URL se o nome do projeto for outro.
-  siteUrl: "https://lp-maia.vercel.app",
-  domainApex: "lp-maia.vercel.app", // sem redirect www; só relevante se adicionar domínio próprio depois
-  appUrl: "https://lp-maia.vercel.app", // troque pela URL do app (ex.: Render) quando tiver
+  // URL canônica do site (com www)
+  siteUrl: "https://www.maiasaas.com.br",
+  domainApex: "maiasaas.com.br", // apex redireciona para www via vercel.json
+  appUrl: "https://www.maiasaas.com.br", // troque pela URL do app (ex.: app.maiasaas.com.br) quando tiver
 
   // ── Contato ─────────────────────────────────────────────────
   phone: {

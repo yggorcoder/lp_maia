@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://lp-maia.vercel.app/sitemap.xml
+Sitemap: https://www.maiasaas.com.br/sitemap.xml
