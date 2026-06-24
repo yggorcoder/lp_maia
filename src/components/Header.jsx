@@ -10,7 +10,7 @@ export default function Header() {
     <header className="fixed inset-x-0 top-0 z-50 border-b border-graphite-border/60 bg-graphite/90 backdrop-blur-md">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4 sm:px-6">
         <a
-          href="#inicio"
+          href="/"
           className="group flex shrink-0 items-center"
           aria-label={`${config.fullName} - Página inicial`}
         >
@@ -28,7 +28,7 @@ export default function Header() {
           {config.nav.map((link) => (
             <a
               key={link.href}
-              href={link.href}
+              href={`/${link.href}`}
               className="text-sm font-medium text-text-muted transition-colors hover:text-white"
             >
               {link.label}
@@ -64,7 +64,7 @@ export default function Header() {
             {config.nav.map((link) => (
               <li key={link.href}>
                 <a
-                  href={link.href}
+                  href={`/${link.href}`}
                   className="block rounded-lg px-3 py-2 text-text-muted transition-colors hover:bg-graphite-card hover:text-white"
                   onClick={() => setOpen(false)}
                 >

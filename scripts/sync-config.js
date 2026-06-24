@@ -29,8 +29,11 @@ Sitemap: ${siteUrl}/sitemap.xml
 fs.writeFileSync(path.join(publicDir, "sitemap.xml"), sitemap);
 fs.writeFileSync(path.join(publicDir, "robots.txt"), robots);
 
-// vercel.json — redirect apex → www (apenas com domínio próprio)
-const vercelConfig = { redirects: [] };
+// vercel.json — redirect apex → www + SPA fallback
+const vercelConfig = {
+  redirects: [],
+  rewrites: [{ source: "/(.*)", destination: "/index.html" }],
+};
 const siteHost = new URL(siteUrl).hostname;
 const isVercelDefault = siteHost.endsWith(".vercel.app");
 

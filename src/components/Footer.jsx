@@ -60,7 +60,7 @@ export default function Footer() {
             <ul className="mt-4 space-y-2">
               <li>
                 <a
-                  href="#inicio"
+                  href="/#inicio"
                   className="text-sm text-text-muted transition-colors hover:text-accent"
                 >
                   Início
@@ -69,13 +69,21 @@ export default function Footer() {
               {config.nav.map((link) => (
                 <li key={link.href}>
                   <a
-                    href={link.href}
+                    href={`/${link.href}`}
                     className="text-sm text-text-muted transition-colors hover:text-accent"
                   >
                     {link.label}
                   </a>
                 </li>
               ))}
+              <li>
+                <a
+                  href="/politica-de-privacidade"
+                  className="text-sm text-text-muted transition-colors hover:text-accent"
+                >
+                  Política de Privacidade
+                </a>
+              </li>
             </ul>
           </nav>
 
@@ -95,7 +103,15 @@ export default function Footer() {
           <p className="text-center text-sm text-text-muted sm:text-left">
             &copy; {year} {config.fullName}. Todos os direitos reservados.
           </p>
-          <p className="text-center text-xs text-text-muted/70 sm:text-right">{footer.legalLine}</p>
+          <div className="flex flex-col items-center gap-2 sm:items-end">
+            <a
+              href="/politica-de-privacidade"
+              className="text-sm text-text-muted transition-colors hover:text-accent"
+            >
+              Política de Privacidade
+            </a>
+            <p className="text-center text-xs text-text-muted/70 sm:text-right">{footer.legalLine}</p>
+          </div>
         </div>
       </div>
     </footer>

@@ -11,5 +11,11 @@
       "destination": "https://www.maiasaas.com.br/:path*",
       "permanent": true
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
   ]
 }
